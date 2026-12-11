@@ -1,0 +1,10 @@
+# Librerie usate dal notebook (versioni con cui è stato verificato, Python 3.10)
+numpy==1.23.5
+pandas==1.5.3
+scikit-learn==1.2.2
+matplotlib==3.7.1
+seaborn==0.12.2
+pydotplus==2.0.2
+pyparsing==3.0.9   # con pyparsing più recenti pydotplus va in errore (TypeError ... ParseResults)
+ipykernel
+# Serve anche Graphviz (programma "dot"): vedi README
